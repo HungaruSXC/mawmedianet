@@ -1,0 +1,92 @@
+Create a modern startup-style responsive website for a media-tech company named MAW Media Networks.
+The design must feel:
+Clean
+Minimal
+Bold typography
+Modern startup aesthetic
+Smooth animations
+Gradient accents
+Premium but innovative
+Similar feel to tech startups (Stripe, Notion, Webflow style)
+Use:
+HTML
+CSS
+Vanilla JavaScript (no frameworks)
+Fully responsive
+Smooth scrolling
+Subtle animations (fade-in, slide-up)
+Glassmorphism or soft gradient background accents
+🏢 Company Overview
+MAW Media Networks is a modern media company built on 3 core pillars:
+MEDIA & BROADCASTING
+HYBRID CAMPAIGN & ADVERTISING
+EVENT MANAGEMENT & ORGANISING
+We bring 15+ years of experience delivering high-impact media, government events, private concerts, and digital campaigns.
+🏛 Government Experience
+MARA
+TEKUN
+FELDA
+1MDB Launching
+And many more
+🎤 Private & Corporate Events
+3 Divas Concert – Secretary Days
+Annual Dinners
+Corporate Events
+🎬 Media & Digital Projects
+Mangala Resorts
+Tamu Hotel & Residence
+Red Hotel KL
+Pakistani Magazine (Digital Marketing)
+Kuantan Livelihood Blog
+Serambi Teruntum Events
+🌟 Latest Highlight
+Co-Organizer & Media Partner for:
+Miss Malaysia Kebaya – ASEAN Fashion & Culture Diplomacy (December 2025)
+👥 Core Team
+Display as modern profile cards with hover animation:
+Amirul Adam Putra
+Mohd Hafizan Alimudin
+Amirul Azhar Ramli
+Siti Adawiah Ismail
+Desmond
+🎨 Design Direction
+Color palette:
+Dark navy or charcoal background
+Gradient accent (purple → blue OR gold → orange)
+White typography
+Soft glow buttons
+Typography:
+Bold modern sans-serif
+Large hero headline
+📌 Website Sections
+Hero Section
+Headline: “Where Media Meets Innovation”
+Subtext: Elevating Media, Events & Brand Experiences
+CTA Button: “Work With Us”
+About Section
+Short impactful startup-style paragraph
+Services Section
+3 pillar cards with icons
+Hover animation
+Experience / Portfolio Section
+Grid layout
+Animated reveal
+Team Section
+Modern profile cards
+Clean and minimal
+Call-To-Action Section
+Bold gradient background
+Text: “Let’s Build Something Impactful Together”
+Contact Section
+Contact form (Name, Email, Message)
+Clean UI
+Button with hover effect
+Footer
+Minimal
+Company name + copyright
+⚡ Extra Requirements
+Add scroll animation (Intersection Observer)
+Add smooth scroll behavior
+Add hover micro-interactions
+Use modern spacing (lots of whitespace)
+Make it feel like a funded startup, not a traditional event company
